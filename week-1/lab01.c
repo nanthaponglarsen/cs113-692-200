@@ -1,11 +1,16 @@
 #include <stdio.h>
-int main()
-{
-    computer_time = 785
-    day = computer_timme/1440;
-    hour = computer_time % 1440 / 60;
-    minn = computer_time %60;
+int main() {
+  int computer_time = 785;
+  //-------------------
 
-    printf("It is %d days %d hours and %d minutes.\n" , day , hour ,minn);
+  int day = computer_time / 1440;
+  int hour = computer_time % 1440 / 60;
+  int minn = computer_time % 60;
 
+   printf("It is %d days %d hours and %d minutes.\n" , day , hour ,minn);
+
+  
+
+
+  return 0;
 }
